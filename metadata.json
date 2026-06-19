@@ -1,0 +1,6 @@
+{
+  "name": "Apex CRM",
+  "description": "A high-performance SaaS CRM designed to track leads, customer lifecycles, and sales pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
